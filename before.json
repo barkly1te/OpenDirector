@@ -1,0 +1,40 @@
+{
+  "commit": "3aafd0abaf8ce6916cea5a1f59f5459329528c04",
+  "command": "opendirector --url LOCAL_FIXTURE --project 00000000-0000-4000-8000-000000000001 canvas create-generation --file create-generation.json",
+  "exitCode": 1,
+  "receipt": {
+    "commandId": "d2ceef51-17c6-4a19-b5f8-b1ea9c28a909",
+    "projectId": "00000000-0000-4000-8000-000000000001",
+    "inputFingerprint": "af3c3d0ce2012809fdb71da063e1a1fd8dd41a3d6a86a7e88ba0084c57acfaf1",
+    "status": "rejected",
+    "changed": [],
+    "jobIds": [],
+    "issues": [
+      {
+        "code": "invalid_input",
+        "message": "The request is invalid. Check the required fields and their formats.",
+        "objectId": null,
+        "field": null
+      }
+    ],
+    "eventCursor": 5
+  },
+  "snapshot": {
+    "unchanged": true,
+    "canvasItems": [
+      {
+        "id": "00000000-0000-4000-8000-000000000004",
+        "title": "Blue reference",
+        "visible": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000005",
+        "title": "Orange reference",
+        "visible": true
+      }
+    ],
+    "generationSpecs": [],
+    "references": [],
+    "jobs": []
+  }
+}

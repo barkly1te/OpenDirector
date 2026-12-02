@@ -1,0 +1,139 @@
+{
+  "commit": "8dcc33bd8efba1ccb62cdfba5b06219af5bc63ef",
+  "command": "opendirector --url LOCAL_FIXTURE --project 00000000-0000-4000-8000-000000000001 canvas create-generation --file create-generation.json",
+  "exitCode": 0,
+  "receipt": {
+    "commandId": "e30ef69d-0f1f-4a51-b87d-a8c5b73c3f28",
+    "projectId": "00000000-0000-4000-8000-000000000001",
+    "inputFingerprint": "2897c277029262b614a6208eed51283eb4947ac3fc02d4e9b352e53b802c3a07",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "canvas_item",
+        "id": "00000000-0000-4000-8000-000000000003",
+        "revision": 1
+      },
+      {
+        "objectType": "generation_spec",
+        "id": "00000000-0000-4000-8000-000000000002",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "00000000-0000-4000-8000-000000000006",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "00000000-0000-4000-8000-000000000007",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 6,
+    "canvasItems": [
+      {
+        "id": "00000000-0000-4000-8000-000000000003",
+        "kind": "image",
+        "revision": 1,
+        "parentId": null,
+        "position": {
+          "x": 535.0,
+          "y": 160.0
+        },
+        "width": 352.0,
+        "height": 198.0,
+        "visible": true,
+        "coordinateSpace": "canvas"
+      }
+    ],
+    "itemIds": [
+      "00000000-0000-4000-8000-000000000003"
+    ],
+    "itemId": "00000000-0000-4000-8000-000000000003",
+    "specIds": [
+      "00000000-0000-4000-8000-000000000002"
+    ],
+    "specId": "00000000-0000-4000-8000-000000000002"
+  },
+  "snapshot": {
+    "unchanged": false,
+    "canvasItems": [
+      {
+        "id": "00000000-0000-4000-8000-000000000004",
+        "title": "Blue reference",
+        "visible": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000005",
+        "title": "Orange reference",
+        "visible": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000003",
+        "title": "Two-reference image",
+        "visible": true
+      }
+    ],
+    "generationSpecs": [
+      {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "prompt": "Combine @Blue reference and @Orange reference.",
+        "promptContent": [
+          {
+            "type": "text",
+            "text": "Combine "
+          },
+          {
+            "type": "reference",
+            "referenceId": "00000000-0000-4000-8000-000000000006"
+          },
+          {
+            "type": "text",
+            "text": " and "
+          },
+          {
+            "type": "reference",
+            "referenceId": "00000000-0000-4000-8000-000000000007"
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "id": "00000000-0000-4000-8000-000000000006",
+        "projectId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "targetSpecId": "00000000-0000-4000-8000-000000000002",
+        "role": "reference",
+        "order": 0,
+        "active": true,
+        "binding": "follow_current",
+        "source": {
+          "objectType": "canvas_item",
+          "id": "00000000-0000-4000-8000-000000000004"
+        }
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000007",
+        "projectId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "targetSpecId": "00000000-0000-4000-8000-000000000002",
+        "role": "reference",
+        "order": 1,
+        "active": true,
+        "binding": "follow_current",
+        "source": {
+          "objectType": "canvas_item",
+          "id": "00000000-0000-4000-8000-000000000005"
+        }
+      }
+    ],
+    "jobs": []
+  }
+}
