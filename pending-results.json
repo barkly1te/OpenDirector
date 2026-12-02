@@ -1,0 +1,16 @@
+{
+  "journaled": {
+    "olderReadWhilePending": 409,
+    "journalUnchanged": true,
+    "olderReadAfterRecovery": 200,
+    "snapshotUnchanged": true,
+    "receiptUnchanged": true
+  },
+  "bundle_written": {
+    "olderReadWhilePending": 409,
+    "journalUnchanged": true,
+    "olderReadAfterRecovery": 200,
+    "snapshotUnchanged": true,
+    "receiptUnchanged": true
+  }
+}

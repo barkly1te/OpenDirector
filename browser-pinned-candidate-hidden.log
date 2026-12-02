@@ -1,0 +1,3 @@
+Running hidden_references.mjs
+PASS hidden reference retained in composer and history; explicit removal remains separate
+Passed hidden_references.mjs

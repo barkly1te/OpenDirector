@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "commandId": "00000000-0000-4000-8000-00000000000f",
+    "projectId": "00000000-0000-4000-8000-000000000001",
+    "inputFingerprint": "fa0a0623880548c7e994d567c4d1b26fa57ff554c755072cbf1ad9bd4ea60545",
+    "status": "rejected",
+    "changed": [],
+    "jobIds": [],
+    "issues": [
+      {
+        "code": "missing_object",
+        "message": "The requested item no longer exists.",
+        "objectId": "00000000-0000-4000-8000-000000000063",
+        "field": null
+      }
+    ],
+    "eventCursor": 5
+  },
+  "snapshotUnchanged": true,
+  "olderStatus": 200,
+  "olderError": null,
+  "olderSameSnapshot": true,
+  "olderOpenStatus": 200,
+  "olderReceiptUnchanged": true,
+  "olderOmittedRetryCode": "command_conflict"
+}

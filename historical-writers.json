@@ -1,0 +1,51 @@
+{
+  "v0.1.0": {
+    "commit": "76f61e769aa943dc79a71ac9604b3893b522657d",
+    "explicitSchemaVersions": {
+      "applied": 1,
+      "rejected": 1
+    }
+  },
+  "v0.1.1": {
+    "commit": "80d3a22dea28bf2f15c7852f8632ff28130dae68",
+    "explicitSchemaVersions": {
+      "applied": 1,
+      "rejected": 1
+    }
+  },
+  "v0.1.2": {
+    "commit": "e0ff6b1aa6a4d08509cd00a10f1bb30d803f7a0d",
+    "explicitSchemaVersions": {
+      "applied": 1,
+      "rejected": 1
+    }
+  },
+  "v0.1.3": {
+    "commit": "9a03ed4ce4826a02fe2ed02babe7db403d54e470",
+    "explicitSchemaVersions": {
+      "applied": 1,
+      "rejected": 1
+    }
+  },
+  "v0.1.4": {
+    "commit": "b375cc3b579b92d01addfbd5d377378d1adf22b4",
+    "explicitSchemaVersions": {
+      "applied": 1,
+      "rejected": 1
+    }
+  },
+  "v0.1.5": {
+    "commit": "ffa16c46f57ec3eab16c9fb2fe677c5ba7097f0d",
+    "explicitSchemaVersions": {
+      "applied": 1,
+      "rejected": 1
+    }
+  },
+  "v0.1.6": {
+    "commit": "2a19aa875af1b540ac9dca8a809061ed9fb28eae",
+    "explicitSchemaVersions": {
+      "applied": 1,
+      "rejected": 1
+    }
+  }
+}
