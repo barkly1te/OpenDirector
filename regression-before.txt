@@ -1,0 +1,5 @@
+FAILED tests/test_creation_canvas_service.py::test_create_generation_with_two_prompt_references[explicit-direct]
+FAILED tests/test_creation_canvas_service.py::test_create_generation_with_two_prompt_references[explicit-batch]
+FAILED tests/test_creation_canvas_service.py::test_create_generation_with_two_prompt_references[mixed-custom-direct]
+FAILED tests/test_creation_canvas_service.py::test_create_generation_with_two_prompt_references[mixed-custom-batch]
+4 failed, 18 passed, 38 deselected in 0.95s

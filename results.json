@@ -1,0 +1,155 @@
+{
+  "writerBefore": "3ed47cdc593c7b08460da2d5e5185d2eaff97a40",
+  "writerAfter": "2f7ac187c196300e1af856d08a95e6e931aec617",
+  "olderReader": "ae5003b641a920b23fa00e8d908ef4367c2d0754",
+  "priorExplicit01": {
+    "savedOrders": [
+      0,
+      1
+    ],
+    "olderReadStatus": 409,
+    "sameSnapshot": false,
+    "olderError": "storage_unavailable"
+  },
+  "patchedExplicit01": {
+    "savedOrders": [
+      0,
+      1
+    ],
+    "olderReadStatus": 200,
+    "sameSnapshot": true,
+    "olderError": null
+  },
+  "patchedOmittedFirst": {
+    "savedOrders": [
+      0,
+      1
+    ],
+    "olderReadStatus": 200,
+    "sameSnapshot": true,
+    "olderError": null
+  },
+  "patchedNonfirstZero": {
+    "savedOrders": [
+      7,
+      0
+    ],
+    "olderReadStatus": 409,
+    "sameSnapshot": false,
+    "olderError": "storage_unavailable"
+  },
+  "browser": {
+    "receipt": {
+      "commandId": "85482473-749d-4e90-8499-8805f8f3055c",
+      "projectId": "00000000-0000-4000-8000-000000000001",
+      "inputFingerprint": "07c6921137a0d1cb8fefef29ef0a443dc25a0b529ad9be94792a5d0c286b8bd4",
+      "status": "applied",
+      "changed": [
+        {
+          "objectType": "canvas_item",
+          "id": "00000000-0000-4000-8000-000000000003",
+          "revision": 1
+        },
+        {
+          "objectType": "generation_spec",
+          "id": "00000000-0000-4000-8000-000000000002",
+          "revision": 1
+        },
+        {
+          "objectType": "reference",
+          "id": "00000000-0000-4000-8000-000000000006",
+          "revision": 1
+        },
+        {
+          "objectType": "reference",
+          "id": "00000000-0000-4000-8000-000000000007",
+          "revision": 1
+        }
+      ],
+      "jobIds": [],
+      "issues": [],
+      "eventCursor": 6
+    },
+    "rejection": {
+      "commandId": "01b674bb-2491-4d7a-a838-1210c3e39256",
+      "projectId": "00000000-0000-4000-8000-000000000001",
+      "inputFingerprint": "1e6548bb8cb9e391ccb527ff6c86e38278f8ebfe14bdc33173904049aeb24322",
+      "status": "rejected",
+      "changed": [],
+      "jobIds": [],
+      "issues": [
+        {
+          "code": "missing_object",
+          "message": "The requested item no longer exists.",
+          "objectId": "00000000-0000-4000-8000-00000000000c",
+          "field": null
+        }
+      ],
+      "eventCursor": 6
+    },
+    "requestsKeptOmittedOrders": true,
+    "orders": [
+      0,
+      1
+    ],
+    "jobCount": 0,
+    "rejectedObjectsAbsent": true
+  },
+  "agent": {
+    "receipt": {
+      "commandId": "9f57421d-e00a-585c-9711-e144b863dd73",
+      "projectId": "00000000-0000-4000-8000-000000000001",
+      "inputFingerprint": "ef33b2b5b054592990b5c776bca75a946b5f493be2e3e90e5bcf3339013003ad",
+      "status": "applied",
+      "changed": [
+        {
+          "objectType": "canvas_item",
+          "id": "00000000-0000-4000-8000-000000000003",
+          "revision": 1
+        },
+        {
+          "objectType": "generation_spec",
+          "id": "00000000-0000-4000-8000-000000000002",
+          "revision": 1
+        },
+        {
+          "objectType": "reference",
+          "id": "00000000-0000-4000-8000-000000000006",
+          "revision": 1
+        },
+        {
+          "objectType": "reference",
+          "id": "00000000-0000-4000-8000-000000000007",
+          "revision": 1
+        }
+      ],
+      "jobIds": [],
+      "issues": [],
+      "eventCursor": 6
+    },
+    "rejection": {
+      "commandId": "41645d83-1db7-56e7-9b40-e3efc1cfe172",
+      "projectId": "00000000-0000-4000-8000-000000000001",
+      "inputFingerprint": "3560e59f8f215b943d9a5cf3e0e1d7e358e12e81bea1450b553e0edfe4b84875",
+      "status": "rejected",
+      "changed": [],
+      "jobIds": [],
+      "issues": [
+        {
+          "code": "missing_object",
+          "message": "\u4e1a\u52a1\u5bf9\u8c61\u4e0d\u5b58\u5728\u3002",
+          "objectId": "00000000-0000-4000-8000-00000000000c",
+          "field": null
+        }
+      ],
+      "eventCursor": 6,
+      "error": "\u4e1a\u52a1\u5bf9\u8c61\u4e0d\u5b58\u5728\u3002"
+    },
+    "orders": [
+      0,
+      1
+    ],
+    "snapshotUnchangedOnRejection": true,
+    "jobCount": 0
+  }
+}
