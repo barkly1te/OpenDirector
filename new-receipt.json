@@ -1,0 +1,71 @@
+{
+  "commit": "3ed47cdc593c7b08460da2d5e5185d2eaff97a40",
+  "receipt": {
+    "commandId": "00000000-0000-4000-8000-000000000009",
+    "projectId": "00000000-0000-4000-8000-000000000001",
+    "inputFingerprint": "566d6831dfced197c176080ba6825690803cf31e9639e85eaf711c378f640929",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "canvas_item",
+        "id": "00000000-0000-4000-8000-00000000000b",
+        "revision": 1
+      },
+      {
+        "objectType": "generation_spec",
+        "id": "00000000-0000-4000-8000-00000000000a",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "00000000-0000-4000-8000-00000000000c",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "00000000-0000-4000-8000-00000000000d",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 7,
+    "canvasItems": [
+      {
+        "id": "00000000-0000-4000-8000-00000000000b",
+        "kind": "image",
+        "revision": 1,
+        "parentId": null,
+        "position": {
+          "x": 530.0,
+          "y": 340.0
+        },
+        "width": 352.0,
+        "height": 198.0,
+        "visible": true,
+        "coordinateSpace": "canvas"
+      }
+    ],
+    "itemIds": [
+      "00000000-0000-4000-8000-00000000000b"
+    ],
+    "itemId": "00000000-0000-4000-8000-00000000000b",
+    "specIds": [
+      "00000000-0000-4000-8000-00000000000a"
+    ],
+    "specId": "00000000-0000-4000-8000-00000000000a"
+  },
+  "savedOrders": [
+    7,
+    1
+  ],
+  "changedOrderRetry": {
+    "exitCode": 1,
+    "response": {
+      "error": "The item changed or is busy. Reload it and try again.",
+      "code": "command_conflict"
+    },
+    "snapshotUnchanged": true
+  },
+  "jobCount": 0
+}

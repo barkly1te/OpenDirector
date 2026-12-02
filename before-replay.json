@@ -1,0 +1,13 @@
+{
+  "commit": "8dcc33bd8efba1ccb62cdfba5b06219af5bc63ef",
+  "exitCode": 1,
+  "response": {
+    "error": "The item changed or is busy. Reload it and try again.",
+    "code": "command_conflict"
+  },
+  "savedOrders": [
+    7,
+    0
+  ],
+  "snapshotUnchanged": true
+}
