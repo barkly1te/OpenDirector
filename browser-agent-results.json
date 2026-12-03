@@ -1,0 +1,116 @@
+{
+  "browser": {
+    "receipt": {
+      "commandId": "4e5b9f59-4953-4afd-ab9a-334cc089d16b",
+      "projectId": "00000000-0000-4000-8000-000000000001",
+      "inputFingerprint": "9e391fc09a9830e24a68da788492356e2f9d81afb8284ad4d5d8f420552cdac3",
+      "status": "applied",
+      "changed": [
+        {
+          "objectType": "canvas_item",
+          "id": "00000000-0000-4000-8000-000000000003",
+          "revision": 1
+        },
+        {
+          "objectType": "generation_spec",
+          "id": "00000000-0000-4000-8000-000000000002",
+          "revision": 1
+        },
+        {
+          "objectType": "reference",
+          "id": "00000000-0000-4000-8000-000000000006",
+          "revision": 1
+        },
+        {
+          "objectType": "reference",
+          "id": "00000000-0000-4000-8000-000000000007",
+          "revision": 1
+        }
+      ],
+      "jobIds": [],
+      "issues": [],
+      "eventCursor": 6
+    },
+    "rejection": {
+      "commandId": "d01cb6c5-5dfa-4ee0-b45b-ed9411f0de29",
+      "projectId": "00000000-0000-4000-8000-000000000001",
+      "inputFingerprint": "dce29806d7d97df76503e655ea151cd96bb7f7fdc1884b95ac4a1ff00315cc57",
+      "status": "rejected",
+      "changed": [],
+      "jobIds": [],
+      "issues": [
+        {
+          "code": "missing_object",
+          "message": "The requested item no longer exists.",
+          "objectId": "00000000-0000-4000-8000-00000000000c",
+          "field": null
+        }
+      ],
+      "eventCursor": 6
+    },
+    "requestsKeptOmittedOrders": true,
+    "orders": [
+      0,
+      1
+    ],
+    "jobCount": 0,
+    "rejectedObjectsAbsent": true
+  },
+  "agent": {
+    "receipt": {
+      "commandId": "55e2837a-611d-5796-be8b-8d3baf345af1",
+      "projectId": "00000000-0000-4000-8000-000000000001",
+      "inputFingerprint": "dec8577018613f9d41ea434fe12f469eb2e1c81153b82413fd6b631cdc0190cb",
+      "status": "applied",
+      "changed": [
+        {
+          "objectType": "canvas_item",
+          "id": "00000000-0000-4000-8000-000000000003",
+          "revision": 1
+        },
+        {
+          "objectType": "generation_spec",
+          "id": "00000000-0000-4000-8000-000000000002",
+          "revision": 1
+        },
+        {
+          "objectType": "reference",
+          "id": "00000000-0000-4000-8000-000000000006",
+          "revision": 1
+        },
+        {
+          "objectType": "reference",
+          "id": "00000000-0000-4000-8000-000000000007",
+          "revision": 1
+        }
+      ],
+      "jobIds": [],
+      "issues": [],
+      "eventCursor": 6
+    },
+    "rejection": {
+      "commandId": "e1483654-a261-54e3-b627-9f8a140e1c5f",
+      "projectId": "00000000-0000-4000-8000-000000000001",
+      "inputFingerprint": "ea3888696fd68eae534ddfc588320aa76e76b4511bfe91884e93e83bcb9a6a77",
+      "status": "rejected",
+      "changed": [],
+      "jobIds": [],
+      "issues": [
+        {
+          "code": "missing_object",
+          "message": "\u4e1a\u52a1\u5bf9\u8c61\u4e0d\u5b58\u5728\u3002",
+          "objectId": "00000000-0000-4000-8000-00000000000c",
+          "field": null
+        }
+      ],
+      "eventCursor": 6,
+      "error": "\u4e1a\u52a1\u5bf9\u8c61\u4e0d\u5b58\u5728\u3002"
+    },
+    "orders": [
+      0,
+      1
+    ],
+    "snapshotUnchangedOnRejection": true,
+    "jobCount": 0
+  }
+}

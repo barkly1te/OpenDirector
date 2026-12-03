@@ -1,0 +1,63 @@
+{
+  "oldRevision": "147b18324c7317e56456861d8b78c1cbf936ce6e",
+  "patchedRevision": "7dfaacb9ebd3fb6a09b61582f46a22c3d36ee3a8",
+  "rejected": {
+    "commandId": "00000000-0000-4000-8000-00000000000f",
+    "projectId": "00000000-0000-4000-8000-000000000001",
+    "inputFingerprint": "e6b36461d8b54fe7a4a3804698882744f228da5434c99bb7fd9365e923d256c3",
+    "status": "rejected",
+    "changed": [],
+    "jobIds": [],
+    "issues": [
+      {
+        "code": "missing_object",
+        "message": "The requested item no longer exists.",
+        "objectId": "00000000-0000-4000-8000-000000000063",
+        "field": null
+      }
+    ],
+    "eventCursor": 5
+  },
+  "oldEdit": {
+    "commandId": "00000000-0000-4000-8000-000000000010",
+    "projectId": "00000000-0000-4000-8000-000000000001",
+    "inputFingerprint": "f5ba14cc7ac1421ccb438cfe9cb63b77d09ced79fb201e34fdcd34c522242588",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "asset",
+        "id": "5651efe9-6bed-5745-84ca-a0d26b35ae3f",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 6
+  },
+  "replayed": {
+    "commandId": "00000000-0000-4000-8000-00000000000f",
+    "projectId": "00000000-0000-4000-8000-000000000001",
+    "inputFingerprint": "e6b36461d8b54fe7a4a3804698882744f228da5434c99bb7fd9365e923d256c3",
+    "status": "rejected",
+    "changed": [],
+    "jobIds": [],
+    "issues": [
+      {
+        "code": "missing_object",
+        "message": "The requested item no longer exists.",
+        "objectId": "00000000-0000-4000-8000-000000000063",
+        "field": null
+      }
+    ],
+    "eventCursor": 5
+  },
+  "changedInput": {
+    "error": "The item changed or is busy. Reload it and try again.",
+    "code": "command_conflict"
+  },
+  "sameReceipt": true,
+  "durableBytesUnchanged": true,
+  "oldEditPreserved": true,
+  "cursorBefore": 5,
+  "cursorAfter": 6
+}
