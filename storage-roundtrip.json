@@ -1,0 +1,374 @@
+{
+  "base": "461f31e44249fcccc12f152adc1e2b79b3348b50",
+  "candidate": "be2f312dc083a4bbbe946ee0fcdacf1b0d4a58a4",
+  "legacy_input": {
+    "commandId": "4f6e2777-fad7-47a0-821c-e4fe1daf5084",
+    "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+    "type": "canvas.createGeneration",
+    "payload": {
+      "spec": {
+        "id": "14f120b7-aec3-4a40-88c6-b86880e1e4ad",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "kind": "text",
+        "purpose": "generation",
+        "prompt": "Use both sources"
+      },
+      "item": {
+        "id": "06478046-6df7-4844-9ba7-2d23f769e491",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "kind": "text",
+        "binding": {
+          "role": "generation",
+          "objectRef": {
+            "id": "14f120b7-aec3-4a40-88c6-b86880e1e4ad"
+          }
+        }
+      },
+      "references": [
+        {
+          "id": "06aa0b62-838d-414e-98cf-dbad061a2d9b",
+          "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+          "targetSpecId": "14f120b7-aec3-4a40-88c6-b86880e1e4ad",
+          "binding": "follow_current",
+          "source": {
+            "id": "226f03c5-812c-4b4c-8a8e-aa78a097f70c"
+          },
+          "order": 7
+        },
+        {
+          "id": "4bbf011f-a286-44d4-890a-4d4dfad5a9aa",
+          "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+          "targetSpecId": "14f120b7-aec3-4a40-88c6-b86880e1e4ad",
+          "binding": "follow_current",
+          "source": {
+            "id": "0d0b9b60-26fd-4046-8f8e-506cfbaa9cc3"
+          }
+        }
+      ]
+    }
+  },
+  "legacy_receipt": {
+    "commandId": "4f6e2777-fad7-47a0-821c-e4fe1daf5084",
+    "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+    "inputFingerprint": "71be5ca4b36dbc736eff4688b5079986fa4bd4d5a202d8d6742a3ff1f03a6cf7",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "canvas_item",
+        "id": "06478046-6df7-4844-9ba7-2d23f769e491",
+        "revision": 1
+      },
+      {
+        "objectType": "generation_spec",
+        "id": "14f120b7-aec3-4a40-88c6-b86880e1e4ad",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "06aa0b62-838d-414e-98cf-dbad061a2d9b",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "4bbf011f-a286-44d4-890a-4d4dfad5a9aa",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 6
+  },
+  "legacy_saved_orders": [
+    7,
+    0
+  ],
+  "rejections": [
+    {
+      "batch": false,
+      "zero": false,
+      "input": {
+        "commandId": "57fae923-8ef3-4a53-a5cc-d3e4fdeab1a6",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "type": "canvas.createGeneration",
+        "payload": {
+          "spec": {
+            "id": "32322bbb-4a0c-4746-a319-c0289dafb198",
+            "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+            "kind": "text",
+            "purpose": "generation",
+            "prompt": "Use both sources"
+          },
+          "item": {
+            "id": "19207ed3-342e-4749-b71b-400505ead198",
+            "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+            "kind": "text",
+            "binding": {
+              "role": "generation",
+              "objectRef": {
+                "id": "32322bbb-4a0c-4746-a319-c0289dafb198"
+              }
+            }
+          },
+          "references": [
+            {
+              "id": "faae739e-1106-415b-90eb-a0823dfabd46",
+              "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+              "targetSpecId": "32322bbb-4a0c-4746-a319-c0289dafb198",
+              "binding": "follow_current",
+              "source": {
+                "id": "226f03c5-812c-4b4c-8a8e-aa78a097f70c"
+              },
+              "order": 7
+            },
+            {
+              "id": "dcbea46a-5aa5-432d-a476-929baa86bc2a",
+              "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+              "targetSpecId": "32322bbb-4a0c-4746-a319-c0289dafb198",
+              "binding": "follow_current",
+              "source": {
+                "id": "4e5f4637-8223-4c4f-b246-0b23865aca60"
+              }
+            }
+          ]
+        }
+      },
+      "receipt": {
+        "commandId": "57fae923-8ef3-4a53-a5cc-d3e4fdeab1a6",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "inputFingerprint": "f8f1f608f75fca2350516412d86424057fb24fea56d8eebdd473947f8e129a16",
+        "status": "rejected",
+        "changed": [],
+        "jobIds": [],
+        "issues": [
+          {
+            "code": "missing_object",
+            "message": "业务对象不存在。",
+            "objectId": "4e5f4637-8223-4c4f-b246-0b23865aca60",
+            "field": null
+          }
+        ],
+        "eventCursor": 6
+      }
+    },
+    {
+      "batch": false,
+      "zero": true,
+      "input": {
+        "commandId": "2eb98c43-0747-4cb2-b022-e5d9c7f7ea69",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "type": "canvas.createGeneration",
+        "payload": {
+          "spec": {
+            "id": "1ae4e7fe-eb25-4ffc-ba25-96e4c3bc182d",
+            "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+            "kind": "text",
+            "purpose": "generation",
+            "prompt": "Use both sources"
+          },
+          "item": {
+            "id": "cd744d79-d20c-4005-bd19-f78ae8902b1f",
+            "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+            "kind": "text",
+            "binding": {
+              "role": "generation",
+              "objectRef": {
+                "id": "1ae4e7fe-eb25-4ffc-ba25-96e4c3bc182d"
+              }
+            }
+          },
+          "references": [
+            {
+              "id": "416fc169-7f51-43fa-aceb-b6f4d7a7a8e5",
+              "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+              "targetSpecId": "1ae4e7fe-eb25-4ffc-ba25-96e4c3bc182d",
+              "binding": "follow_current",
+              "source": {
+                "id": "226f03c5-812c-4b4c-8a8e-aa78a097f70c"
+              },
+              "order": 7
+            },
+            {
+              "id": "f7756421-a7e8-4441-b91e-f3421b3dc248",
+              "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+              "targetSpecId": "1ae4e7fe-eb25-4ffc-ba25-96e4c3bc182d",
+              "binding": "follow_current",
+              "source": {
+                "id": "a0a43c63-d084-4a6c-a754-ac36eebeb663"
+              },
+              "order": 0
+            }
+          ]
+        }
+      },
+      "receipt": {
+        "commandId": "2eb98c43-0747-4cb2-b022-e5d9c7f7ea69",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "inputFingerprint": "49a69601dc22a0031b495c6c2ff613a796af1545a9b22c8fa70e82323b53e14c",
+        "status": "rejected",
+        "changed": [],
+        "jobIds": [],
+        "issues": [
+          {
+            "code": "missing_object",
+            "message": "业务对象不存在。",
+            "objectId": "a0a43c63-d084-4a6c-a754-ac36eebeb663",
+            "field": null
+          }
+        ],
+        "eventCursor": 6
+      }
+    },
+    {
+      "batch": true,
+      "zero": false,
+      "input": {
+        "commandId": "5b8e18c3-0353-4306-9b49-818fe61f6082",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "type": "creation.batch",
+        "payload": {
+          "operations": [
+            {
+              "type": "canvas.createGeneration",
+              "payload": {
+                "spec": {
+                  "id": "f2c3c937-c5c7-457a-9f82-d8dc1059887a",
+                  "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+                  "kind": "text",
+                  "purpose": "generation",
+                  "prompt": "Use both sources"
+                },
+                "item": {
+                  "id": "384067d7-00a6-4b1d-baf3-79be698ff4c2",
+                  "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+                  "kind": "text",
+                  "binding": {
+                    "role": "generation",
+                    "objectRef": {
+                      "id": "f2c3c937-c5c7-457a-9f82-d8dc1059887a"
+                    }
+                  }
+                },
+                "references": [
+                  {
+                    "id": "185b07ef-1a95-4c0c-a47d-17b7ddeac123",
+                    "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+                    "targetSpecId": "f2c3c937-c5c7-457a-9f82-d8dc1059887a",
+                    "binding": "follow_current",
+                    "source": {
+                      "id": "226f03c5-812c-4b4c-8a8e-aa78a097f70c"
+                    },
+                    "order": 7
+                  },
+                  {
+                    "id": "277f0f23-59fd-415d-a66f-1f350448d364",
+                    "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+                    "targetSpecId": "f2c3c937-c5c7-457a-9f82-d8dc1059887a",
+                    "binding": "follow_current",
+                    "source": {
+                      "id": "40919d75-0480-450a-a1f0-549584a7eb85"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "receipt": {
+        "commandId": "5b8e18c3-0353-4306-9b49-818fe61f6082",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "inputFingerprint": "53f41005b1a14b10d65aa72095a477476052e829312009eadecedb0cb1396f90",
+        "status": "rejected",
+        "changed": [],
+        "jobIds": [],
+        "issues": [
+          {
+            "code": "missing_object",
+            "message": "业务对象不存在。",
+            "objectId": "40919d75-0480-450a-a1f0-549584a7eb85",
+            "field": null
+          }
+        ],
+        "eventCursor": 6
+      }
+    },
+    {
+      "batch": true,
+      "zero": true,
+      "input": {
+        "commandId": "ff2e63e8-80e6-4325-ab9d-7b2a95d37498",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "type": "creation.batch",
+        "payload": {
+          "operations": [
+            {
+              "type": "canvas.createGeneration",
+              "payload": {
+                "spec": {
+                  "id": "cf5129a1-04fd-423c-9114-aa1f29c95a5d",
+                  "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+                  "kind": "text",
+                  "purpose": "generation",
+                  "prompt": "Use both sources"
+                },
+                "item": {
+                  "id": "c1376343-6141-47a8-91b8-818f3d0fedac",
+                  "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+                  "kind": "text",
+                  "binding": {
+                    "role": "generation",
+                    "objectRef": {
+                      "id": "cf5129a1-04fd-423c-9114-aa1f29c95a5d"
+                    }
+                  }
+                },
+                "references": [
+                  {
+                    "id": "aaf96a86-a125-44c7-8a75-65140a6cf724",
+                    "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+                    "targetSpecId": "cf5129a1-04fd-423c-9114-aa1f29c95a5d",
+                    "binding": "follow_current",
+                    "source": {
+                      "id": "226f03c5-812c-4b4c-8a8e-aa78a097f70c"
+                    },
+                    "order": 7
+                  },
+                  {
+                    "id": "76a90faa-82f6-47a8-a4ac-264dbb351a2b",
+                    "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+                    "targetSpecId": "cf5129a1-04fd-423c-9114-aa1f29c95a5d",
+                    "binding": "follow_current",
+                    "source": {
+                      "id": "276c1544-87ea-4d9c-aa5d-80fe18e70b4f"
+                    },
+                    "order": 0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "receipt": {
+        "commandId": "ff2e63e8-80e6-4325-ab9d-7b2a95d37498",
+        "projectId": "1bc43c4b-516a-4ecb-9e67-849ec13b06ce",
+        "inputFingerprint": "569167d182b70cefc4038b62fea52ca3574519104de3b7786be92be5ea5d9d65",
+        "status": "rejected",
+        "changed": [],
+        "jobIds": [],
+        "issues": [
+          {
+            "code": "missing_object",
+            "message": "业务对象不存在。",
+            "objectId": "276c1544-87ea-4d9c-aa5d-80fe18e70b4f",
+            "field": null
+          }
+        ],
+        "eventCursor": 6
+      }
+    }
+  ],
+  "old_reader_saved_edit": "old-edit.md",
+  "job_count": 0,
+  "changed_order_conflicts": 4
+}
