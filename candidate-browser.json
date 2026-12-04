@@ -1,0 +1,220 @@
+{
+  "input": {
+    "spec": {
+      "id": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+      "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+      "kind": "text",
+      "purpose": "generation",
+      "promptContent": [
+        {
+          "type": "reference",
+          "referenceId": "20a892a9-592c-460c-8abd-5fa287cc09d4"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "reference",
+          "referenceId": "1f715142-29e4-4f58-8b9c-be1e17be9655"
+        }
+      ]
+    },
+    "item": {
+      "id": "38173ab1-ff9a-43a2-9288-1adf8bef1741",
+      "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+      "kind": "text",
+      "title": "Atomic references",
+      "position": {
+        "x": 730,
+        "y": 225
+      },
+      "binding": {
+        "role": "generation",
+        "objectRef": {
+          "id": "59f78285-d9d5-4bd7-81e2-65ff341d7053"
+        }
+      }
+    },
+    "references": [
+      {
+        "id": "20a892a9-592c-460c-8abd-5fa287cc09d4",
+        "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+        "targetSpecId": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+        "binding": "follow_current",
+        "source": {
+          "id": "db46223d-9593-41d7-af4d-8821e723c8d0"
+        }
+      },
+      {
+        "id": "1f715142-29e4-4f58-8b9c-be1e17be9655",
+        "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+        "targetSpecId": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+        "binding": "follow_current",
+        "source": {
+          "id": "87cf6fa0-3e37-4d4e-953c-8cfdd0a45309"
+        }
+      }
+    ]
+  },
+  "receipt": {
+    "commandId": "4a64bc26-02f7-426d-91f6-c5f9c9ccdbe2",
+    "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+    "inputFingerprint": "418852c2be1a89ccff419090d6ec3ecb491b4001290542f39bd71a9746bb683b",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "canvas_item",
+        "id": "38173ab1-ff9a-43a2-9288-1adf8bef1741",
+        "revision": 1
+      },
+      {
+        "objectType": "generation_spec",
+        "id": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "1f715142-29e4-4f58-8b9c-be1e17be9655",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "20a892a9-592c-460c-8abd-5fa287cc09d4",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 6
+  },
+  "rejection": {
+    "input": {
+      "spec": {
+        "id": "b1ed7bd9-45f7-4ad0-9817-0bb2a777a24f",
+        "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+        "kind": "text",
+        "purpose": "generation",
+        "promptContent": [
+          {
+            "type": "reference",
+            "referenceId": "1fd1527c-98dd-4ba9-9153-603aa65d1b00"
+          },
+          {
+            "type": "text",
+            "text": " and "
+          },
+          {
+            "type": "reference",
+            "referenceId": "af7a2189-dc12-4def-977d-2c8b34c0b0ee"
+          }
+        ]
+      },
+      "item": {
+        "id": "17566797-a379-407d-b88a-71338682d797",
+        "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+        "kind": "text",
+        "title": "Atomic references",
+        "position": {
+          "x": 730,
+          "y": 225
+        },
+        "binding": {
+          "role": "generation",
+          "objectRef": {
+            "id": "b1ed7bd9-45f7-4ad0-9817-0bb2a777a24f"
+          }
+        }
+      },
+      "references": [
+        {
+          "id": "1fd1527c-98dd-4ba9-9153-603aa65d1b00",
+          "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+          "targetSpecId": "b1ed7bd9-45f7-4ad0-9817-0bb2a777a24f",
+          "binding": "follow_current",
+          "source": {
+            "id": "db46223d-9593-41d7-af4d-8821e723c8d0"
+          }
+        },
+        {
+          "id": "af7a2189-dc12-4def-977d-2c8b34c0b0ee",
+          "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+          "targetSpecId": "b1ed7bd9-45f7-4ad0-9817-0bb2a777a24f",
+          "binding": "follow_current",
+          "source": {
+            "id": "d2e19778-5c9e-48f6-8f31-c85a9e5719c1"
+          }
+        }
+      ]
+    },
+    "receipt": {
+      "commandId": "b853c306-c841-44ae-80d0-0a495194a6db",
+      "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+      "inputFingerprint": "d4c992327e86b4ac3b34e9a090c5393097794da6b838bd703d8dae400f9e2de6",
+      "status": "rejected",
+      "changed": [],
+      "jobIds": [],
+      "issues": [
+        {
+          "code": "missing_object",
+          "message": "The requested item no longer exists.",
+          "objectId": "d2e19778-5c9e-48f6-8f31-c85a9e5719c1",
+          "field": null
+        }
+      ],
+      "eventCursor": 6
+    }
+  },
+  "before": {
+    "cursor": 5,
+    "canvasItems": 2
+  },
+  "afterReload": {
+    "cursor": 6,
+    "canvasItems": [
+      {
+        "id": "db46223d-9593-41d7-af4d-8821e723c8d0",
+        "title": "Character"
+      },
+      {
+        "id": "87cf6fa0-3e37-4d4e-953c-8cfdd0a45309",
+        "title": "Setting"
+      },
+      {
+        "id": "38173ab1-ff9a-43a2-9288-1adf8bef1741",
+        "title": "Atomic references"
+      }
+    ],
+    "references": [
+      {
+        "id": "20a892a9-592c-460c-8abd-5fa287cc09d4",
+        "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+        "revision": 1,
+        "targetSpecId": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+        "role": "reference",
+        "order": 0,
+        "active": true,
+        "binding": "follow_current",
+        "source": {
+          "objectType": "canvas_item",
+          "id": "db46223d-9593-41d7-af4d-8821e723c8d0"
+        }
+      },
+      {
+        "id": "1f715142-29e4-4f58-8b9c-be1e17be9655",
+        "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+        "revision": 1,
+        "targetSpecId": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+        "role": "reference",
+        "order": 1,
+        "active": true,
+        "binding": "follow_current",
+        "source": {
+          "objectType": "canvas_item",
+          "id": "87cf6fa0-3e37-4d4e-953c-8cfdd0a45309"
+        }
+      }
+    ],
+    "jobs": []
+  }
+}

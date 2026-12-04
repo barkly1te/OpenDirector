@@ -1,0 +1,97 @@
+{
+  "input": {
+    "spec": {
+      "id": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+      "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+      "kind": "text",
+      "purpose": "generation",
+      "promptContent": [
+        {
+          "type": "reference",
+          "referenceId": "20a892a9-592c-460c-8abd-5fa287cc09d4"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "reference",
+          "referenceId": "1f715142-29e4-4f58-8b9c-be1e17be9655"
+        }
+      ]
+    },
+    "item": {
+      "id": "38173ab1-ff9a-43a2-9288-1adf8bef1741",
+      "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+      "kind": "text",
+      "title": "Atomic references",
+      "position": {
+        "x": 730,
+        "y": 225
+      },
+      "binding": {
+        "role": "generation",
+        "objectRef": {
+          "id": "59f78285-d9d5-4bd7-81e2-65ff341d7053"
+        }
+      }
+    },
+    "references": [
+      {
+        "id": "20a892a9-592c-460c-8abd-5fa287cc09d4",
+        "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+        "targetSpecId": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+        "binding": "follow_current",
+        "source": {
+          "id": "db46223d-9593-41d7-af4d-8821e723c8d0"
+        }
+      },
+      {
+        "id": "1f715142-29e4-4f58-8b9c-be1e17be9655",
+        "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+        "targetSpecId": "59f78285-d9d5-4bd7-81e2-65ff341d7053",
+        "binding": "follow_current",
+        "source": {
+          "id": "87cf6fa0-3e37-4d4e-953c-8cfdd0a45309"
+        }
+      }
+    ]
+  },
+  "receipt": {
+    "commandId": "1e04a9fd-be26-415b-9140-b8da2678da40",
+    "projectId": "29f217d3-776b-45e9-9095-6c45222d7188",
+    "inputFingerprint": "10c303a3aad8b97ddf6a8980594d1173823870668c6ecf996fb7510310896647",
+    "status": "rejected",
+    "changed": [],
+    "jobIds": [],
+    "issues": [
+      {
+        "code": "invalid_input",
+        "message": "The request is invalid. Check the required fields and their formats.",
+        "objectId": null,
+        "field": null
+      }
+    ],
+    "eventCursor": 5
+  },
+  "rejection": null,
+  "before": {
+    "cursor": 5,
+    "canvasItems": 2
+  },
+  "afterReload": {
+    "cursor": 5,
+    "canvasItems": [
+      {
+        "id": "db46223d-9593-41d7-af4d-8821e723c8d0",
+        "title": "Character"
+      },
+      {
+        "id": "87cf6fa0-3e37-4d4e-953c-8cfdd0a45309",
+        "title": "Setting"
+      }
+    ],
+    "references": [],
+    "jobs": []
+  }
+}
