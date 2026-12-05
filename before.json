@@ -1,0 +1,105 @@
+{
+  "sha": "4cd524ce5ddcd331ea47dd5bf494230f17f64014",
+  "fixture": "tests/fixtures/timeline-text/visual-a.mp4",
+  "fixtureSha256": "46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+  "command": "opendirector editor create --file -",
+  "input": {
+    "payload": {
+      "document": {
+        "id": "4500cb44-b0b1-44b4-aa76-b871f6a0cad3",
+        "projectId": "ee8b0493-7f13-4d4f-8d63-c2dd009b7009",
+        "kind": "timeline",
+        "data": {
+          "fps": 24,
+          "width": 640,
+          "height": 360,
+          "tracks": [
+            {
+              "id": "visual",
+              "kind": "visual",
+              "title": "Visual",
+              "clips": [
+                {
+                  "id": "fixture-video",
+                  "inPoint": 0,
+                  "outPoint": 1,
+                  "resource": {
+                    "asset": {
+                      "assetId": "f9c839e7-5625-56ee-800f-8b53df5888ac",
+                      "kind": "video",
+                      "fingerprint": "sha256:46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+                      "revision": 1
+                    },
+                    "title": "Fixture video"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "receipt": {
+    "commandId": "f1734fa6-80a7-4c20-8a5b-96296a274d69",
+    "projectId": "ee8b0493-7f13-4d4f-8d63-c2dd009b7009",
+    "inputFingerprint": "b58996a7ac6befefec9837e0e071e3715175f6fdd5e04000af76c26e75a59976",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "editor_document",
+        "id": "4500cb44-b0b1-44b4-aa76-b871f6a0cad3",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 3
+  },
+  "created": {
+    "editorDocument": {
+      "id": "4500cb44-b0b1-44b4-aa76-b871f6a0cad3",
+      "projectId": "ee8b0493-7f13-4d4f-8d63-c2dd009b7009",
+      "revision": 1,
+      "schemaVersion": 1,
+      "inputConnections": [],
+      "kind": "timeline",
+      "data": {
+        "fps": 24,
+        "width": 640,
+        "height": 360,
+        "tracks": [
+          {
+            "id": "visual",
+            "kind": "visual",
+            "title": "Visual",
+            "muted": false,
+            "clips": [
+              {
+                "id": "fixture-video",
+                "resource": {
+                  "asset": {
+                    "assetId": "f9c839e7-5625-56ee-800f-8b53df5888ac",
+                    "revision": 1,
+                    "fingerprint": "sha256:46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+                    "kind": "video"
+                  },
+                  "title": "Fixture video",
+                  "durationSeconds": null
+                },
+                "start": null,
+                "inPoint": 0,
+                "outPoint": 1,
+                "speed": 1,
+                "volume": 1,
+                "muted": false
+              }
+            ]
+          }
+        ],
+        "importedAssets": []
+      }
+    },
+    "canvasItems": []
+  }
+}

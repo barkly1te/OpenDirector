@@ -1,0 +1,306 @@
+{
+  "sha": "2c946cfdec75db530471160286043b3e3b75767a",
+  "fixture": "tests/fixtures/timeline-text/visual-a.mp4",
+  "fixtureSha256": "46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+  "command": "opendirector timeline create --file -",
+  "input": {
+    "payload": {
+      "document": {
+        "id": "74604f00-9170-47d3-9e78-f98680b04ebf",
+        "projectId": "e091ff80-ec29-4332-8202-7f84a8d8d6f9",
+        "kind": "timeline",
+        "data": {
+          "fps": 24,
+          "width": 640,
+          "height": 360,
+          "tracks": [
+            {
+              "id": "visual",
+              "kind": "visual",
+              "title": "Visual",
+              "clips": [
+                {
+                  "id": "fixture-video",
+                  "inPoint": 0,
+                  "outPoint": 1,
+                  "resource": {
+                    "asset": {
+                      "assetId": "ad00581a-7a87-5680-a7ed-5a5ccb8794ac",
+                      "kind": "video",
+                      "fingerprint": "sha256:46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+                      "revision": 1
+                    },
+                    "title": "Fixture video"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "itemId": "fd1e15df-94a8-485e-b4ea-f96c81c7cbab",
+      "title": "Agent-created timeline",
+      "position": {
+        "x": 180,
+        "y": 120
+      }
+    }
+  },
+  "receipt": {
+    "commandId": "13800222-43f8-4a86-b95f-b1b7c21c3241",
+    "projectId": "e091ff80-ec29-4332-8202-7f84a8d8d6f9",
+    "inputFingerprint": "db99c98ee64c899f39f0c8ed50931488dc71c88654882dc06b6a8aa9dd0038af",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "canvas_item",
+        "id": "fd1e15df-94a8-485e-b4ea-f96c81c7cbab",
+        "revision": 1
+      },
+      {
+        "objectType": "editor_document",
+        "id": "74604f00-9170-47d3-9e78-f98680b04ebf",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 3,
+    "canvasPlacements": [
+      {
+        "itemId": "fd1e15df-94a8-485e-b4ea-f96c81c7cbab",
+        "parentId": null,
+        "position": {
+          "x": 180,
+          "y": 120
+        },
+        "canvasPosition": {
+          "x": 180,
+          "y": 120
+        }
+      }
+    ],
+    "canvasItems": [
+      {
+        "id": "fd1e15df-94a8-485e-b4ea-f96c81c7cbab",
+        "kind": "timeline",
+        "revision": 1,
+        "parentId": null,
+        "position": {
+          "x": 180,
+          "y": 120
+        },
+        "width": 352,
+        "height": 198,
+        "visible": true,
+        "coordinateSpace": "canvas"
+      }
+    ],
+    "itemIds": [
+      "fd1e15df-94a8-485e-b4ea-f96c81c7cbab"
+    ],
+    "itemId": "fd1e15df-94a8-485e-b4ea-f96c81c7cbab"
+  },
+  "created": {
+    "editorDocument": {
+      "id": "74604f00-9170-47d3-9e78-f98680b04ebf",
+      "projectId": "e091ff80-ec29-4332-8202-7f84a8d8d6f9",
+      "revision": 1,
+      "schemaVersion": 1,
+      "inputConnections": [],
+      "kind": "timeline",
+      "data": {
+        "fps": 24,
+        "width": 640,
+        "height": 360,
+        "tracks": [
+          {
+            "id": "visual",
+            "kind": "visual",
+            "title": "Visual",
+            "muted": false,
+            "clips": [
+              {
+                "id": "fixture-video",
+                "resource": {
+                  "asset": {
+                    "assetId": "ad00581a-7a87-5680-a7ed-5a5ccb8794ac",
+                    "revision": 1,
+                    "fingerprint": "sha256:46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+                    "kind": "video"
+                  },
+                  "title": "Fixture video",
+                  "durationSeconds": null
+                },
+                "start": null,
+                "inPoint": 0,
+                "outPoint": 1,
+                "speed": 1,
+                "volume": 1,
+                "muted": false
+              }
+            ]
+          }
+        ],
+        "importedAssets": []
+      }
+    },
+    "canvasItems": [
+      {
+        "id": "fd1e15df-94a8-485e-b4ea-f96c81c7cbab",
+        "projectId": "e091ff80-ec29-4332-8202-7f84a8d8d6f9",
+        "revision": 1,
+        "kind": "timeline",
+        "title": "Agent-created timeline",
+        "position": {
+          "x": 180,
+          "y": 120
+        },
+        "width": 352,
+        "height": 198,
+        "zIndex": 0,
+        "locked": false,
+        "visible": true,
+        "parentId": null,
+        "tags": [],
+        "binding": {
+          "role": "editor",
+          "objectRef": {
+            "objectType": "editor_document",
+            "id": "74604f00-9170-47d3-9e78-f98680b04ebf",
+            "kind": "timeline"
+          }
+        }
+      }
+    ]
+  },
+  "firstSaved": {
+    "id": "74604f00-9170-47d3-9e78-f98680b04ebf",
+    "projectId": "e091ff80-ec29-4332-8202-7f84a8d8d6f9",
+    "revision": 2,
+    "schemaVersion": 1,
+    "inputConnections": [],
+    "kind": "timeline",
+    "data": {
+      "fps": 25,
+      "width": 640,
+      "height": 360,
+      "tracks": [
+        {
+          "id": "visual",
+          "kind": "visual",
+          "title": "Visual",
+          "muted": false,
+          "clips": [
+            {
+              "id": "fixture-video",
+              "resource": {
+                "asset": {
+                  "assetId": "ad00581a-7a87-5680-a7ed-5a5ccb8794ac",
+                  "revision": 1,
+                  "fingerprint": "sha256:46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+                  "kind": "video"
+                },
+                "title": "Fixture video",
+                "durationSeconds": 3
+              },
+              "start": null,
+              "inPoint": 0,
+              "outPoint": 1,
+              "speed": 1,
+              "volume": 1,
+              "muted": false
+            }
+          ]
+        }
+      ],
+      "importedAssets": []
+    }
+  },
+  "reopened": {
+    "id": "74604f00-9170-47d3-9e78-f98680b04ebf",
+    "projectId": "e091ff80-ec29-4332-8202-7f84a8d8d6f9",
+    "revision": 2,
+    "schemaVersion": 1,
+    "inputConnections": [],
+    "kind": "timeline",
+    "data": {
+      "fps": 25,
+      "width": 640,
+      "height": 360,
+      "tracks": [
+        {
+          "id": "visual",
+          "kind": "visual",
+          "title": "Visual",
+          "muted": false,
+          "clips": [
+            {
+              "id": "fixture-video",
+              "resource": {
+                "asset": {
+                  "assetId": "ad00581a-7a87-5680-a7ed-5a5ccb8794ac",
+                  "revision": 1,
+                  "fingerprint": "sha256:46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+                  "kind": "video"
+                },
+                "title": "Fixture video",
+                "durationSeconds": 3
+              },
+              "start": null,
+              "inPoint": 0,
+              "outPoint": 1,
+              "speed": 1,
+              "volume": 1,
+              "muted": false
+            }
+          ]
+        }
+      ],
+      "importedAssets": []
+    }
+  },
+  "editedAgain": {
+    "id": "74604f00-9170-47d3-9e78-f98680b04ebf",
+    "projectId": "e091ff80-ec29-4332-8202-7f84a8d8d6f9",
+    "revision": 3,
+    "schemaVersion": 1,
+    "inputConnections": [],
+    "kind": "timeline",
+    "data": {
+      "fps": 30,
+      "width": 640,
+      "height": 360,
+      "tracks": [
+        {
+          "id": "visual",
+          "kind": "visual",
+          "title": "Visual",
+          "muted": false,
+          "clips": [
+            {
+              "id": "fixture-video",
+              "resource": {
+                "asset": {
+                  "assetId": "ad00581a-7a87-5680-a7ed-5a5ccb8794ac",
+                  "revision": 1,
+                  "fingerprint": "sha256:46343ef7499f669379bb1e13dbf4a2762ed79e8befee16b82bceb374e7283032",
+                  "kind": "video"
+                },
+                "title": "Fixture video",
+                "durationSeconds": 3
+              },
+              "start": null,
+              "inPoint": 0,
+              "outPoint": 1,
+              "speed": 1,
+              "volume": 1,
+              "muted": false
+            }
+          ]
+        }
+      ],
+      "importedAssets": []
+    }
+  }
+}
