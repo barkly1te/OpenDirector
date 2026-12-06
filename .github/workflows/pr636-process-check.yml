@@ -1,0 +1,38 @@
+name: Compare PR 636 native cancellation on both revisions
+on:
+  push:
+    branches: ['evidence/pr636-6aef6f0e']
+    paths: ['.github/workflows/pr636-process-check.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        revision: ['d009b37e24c549b4524f3e72f5fb66ebf86f46c0', '6aef6f0e077329108cece7a0abead9cb6334f9a5']
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ matrix.revision }}
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version-file: '.nvmrc'
+      - run: python -m pip install -r requirements.txt
+      - name: Repeat unchanged native cancellation fixture
+        run: |
+          git rev-parse HEAD
+          cases=()
+          for n in {1..25}; do cases+=('tests/test_native_runtime.py::test_cancel_native_process_group[codex]'); done
+          python -m pytest --keep-duplicates -q --tb=short "${cases[@]}" --junitxml=cancellation.xml
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cancellation-${{ matrix.revision }}
+          path: cancellation.xml
