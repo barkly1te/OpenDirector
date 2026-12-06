@@ -1,0 +1,226 @@
+{
+  "commit": "4be6ecb31cdff99f5286d623d09f0aab073a33d5",
+  "entry": "creationClient.command",
+  "renderedEdgeIds": [
+    "4c72184e-f946-455b-9aa6-06342e241fa3",
+    "a5501cf5-fa95-4ed8-9a1c-965072cc6310"
+  ],
+  "input": {
+    "spec": {
+      "id": "2442f5c5-3060-488d-aa9c-9cc6eb494f80",
+      "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+      "kind": "text",
+      "purpose": "generation",
+      "promptContent": [
+        {
+          "type": "reference",
+          "referenceId": "4c72184e-f946-455b-9aa6-06342e241fa3"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "reference",
+          "referenceId": "a5501cf5-fa95-4ed8-9a1c-965072cc6310"
+        }
+      ]
+    },
+    "item": {
+      "id": "d5660b8c-3633-472b-a778-5a33758801c7",
+      "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+      "kind": "text",
+      "title": "Atomic references",
+      "position": {
+        "x": 730,
+        "y": 225
+      },
+      "binding": {
+        "role": "generation",
+        "objectRef": {
+          "id": "2442f5c5-3060-488d-aa9c-9cc6eb494f80"
+        }
+      }
+    },
+    "references": [
+      {
+        "id": "4c72184e-f946-455b-9aa6-06342e241fa3",
+        "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+        "targetSpecId": "2442f5c5-3060-488d-aa9c-9cc6eb494f80",
+        "binding": "follow_current",
+        "source": {
+          "id": "9c1c4055-25ba-4e50-b6ca-9bad666149a9"
+        }
+      },
+      {
+        "id": "a5501cf5-fa95-4ed8-9a1c-965072cc6310",
+        "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+        "targetSpecId": "2442f5c5-3060-488d-aa9c-9cc6eb494f80",
+        "binding": "follow_current",
+        "source": {
+          "id": "8d8921bb-39ef-4f22-a41c-c4e3107361f0"
+        }
+      }
+    ]
+  },
+  "receipt": {
+    "commandId": "d839ec1d-5acc-4613-88f4-34b40dbe2bba",
+    "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+    "inputFingerprint": "3c99e16118f2ec8e10b388a303b6c024c62ff3e0c1bdbef6ecbf61f1314db846",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "canvas_item",
+        "id": "d5660b8c-3633-472b-a778-5a33758801c7",
+        "revision": 1
+      },
+      {
+        "objectType": "generation_spec",
+        "id": "2442f5c5-3060-488d-aa9c-9cc6eb494f80",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "4c72184e-f946-455b-9aa6-06342e241fa3",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "a5501cf5-fa95-4ed8-9a1c-965072cc6310",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 6
+  },
+  "rejection": {
+    "input": {
+      "spec": {
+        "id": "1b755cf7-ca30-4c09-8fa7-d41d810ae9da",
+        "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+        "kind": "text",
+        "purpose": "generation",
+        "promptContent": [
+          {
+            "type": "reference",
+            "referenceId": "1411c3a1-1d4b-45fb-9371-ec02848925d6"
+          },
+          {
+            "type": "text",
+            "text": " and "
+          },
+          {
+            "type": "reference",
+            "referenceId": "152e1524-694f-4c57-b7a9-26c3d6c7e13b"
+          }
+        ]
+      },
+      "item": {
+        "id": "ab65bb16-3d48-40be-b120-448d750529b7",
+        "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+        "kind": "text",
+        "title": "Atomic references",
+        "position": {
+          "x": 730,
+          "y": 225
+        },
+        "binding": {
+          "role": "generation",
+          "objectRef": {
+            "id": "1b755cf7-ca30-4c09-8fa7-d41d810ae9da"
+          }
+        }
+      },
+      "references": [
+        {
+          "id": "1411c3a1-1d4b-45fb-9371-ec02848925d6",
+          "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+          "targetSpecId": "1b755cf7-ca30-4c09-8fa7-d41d810ae9da",
+          "binding": "follow_current",
+          "source": {
+            "id": "9c1c4055-25ba-4e50-b6ca-9bad666149a9"
+          }
+        },
+        {
+          "id": "152e1524-694f-4c57-b7a9-26c3d6c7e13b",
+          "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+          "targetSpecId": "1b755cf7-ca30-4c09-8fa7-d41d810ae9da",
+          "binding": "follow_current",
+          "source": {
+            "id": "3db50c37-5f56-4b5c-91fa-51d78cb99835"
+          }
+        }
+      ]
+    },
+    "receipt": {
+      "commandId": "2b6df078-8873-4a81-824b-a9e16951fea7",
+      "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+      "inputFingerprint": "e6a0097b8c377596f938d8d258eed9cc0677139fad6c37293bf82b8f6b14ceb5",
+      "status": "rejected",
+      "changed": [],
+      "jobIds": [],
+      "issues": [
+        {
+          "code": "missing_object",
+          "message": "The requested item no longer exists.",
+          "objectId": "3db50c37-5f56-4b5c-91fa-51d78cb99835",
+          "field": null
+        }
+      ],
+      "eventCursor": 6
+    }
+  },
+  "before": {
+    "cursor": 5,
+    "canvasItems": 2
+  },
+  "afterReload": {
+    "cursor": 6,
+    "canvasItems": [
+      {
+        "id": "9c1c4055-25ba-4e50-b6ca-9bad666149a9",
+        "title": "Character"
+      },
+      {
+        "id": "8d8921bb-39ef-4f22-a41c-c4e3107361f0",
+        "title": "Setting"
+      },
+      {
+        "id": "d5660b8c-3633-472b-a778-5a33758801c7",
+        "title": "Atomic references"
+      }
+    ],
+    "references": [
+      {
+        "id": "4c72184e-f946-455b-9aa6-06342e241fa3",
+        "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+        "revision": 1,
+        "targetSpecId": "2442f5c5-3060-488d-aa9c-9cc6eb494f80",
+        "role": "reference",
+        "order": 0,
+        "active": true,
+        "binding": "follow_current",
+        "source": {
+          "objectType": "canvas_item",
+          "id": "9c1c4055-25ba-4e50-b6ca-9bad666149a9"
+        }
+      },
+      {
+        "id": "a5501cf5-fa95-4ed8-9a1c-965072cc6310",
+        "projectId": "b2c45bec-b8ba-4fb2-94e8-e5cf80a6924e",
+        "revision": 1,
+        "targetSpecId": "2442f5c5-3060-488d-aa9c-9cc6eb494f80",
+        "role": "reference",
+        "order": 1,
+        "active": true,
+        "binding": "follow_current",
+        "source": {
+          "objectType": "canvas_item",
+          "id": "8d8921bb-39ef-4f22-a41c-c4e3107361f0"
+        }
+      }
+    ],
+    "jobs": []
+  }
+}

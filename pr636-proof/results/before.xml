@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="5" skipped="0" tests="5" time="0.763" timestamp="2026-12-06T05:44:38.342150+00:00" hostname="runnervm986ps"><testcase classname="tests.test_creation_canvas_service" name="test_create_generation_with_two_prompt_references[explicit-direct]" time="0.074"><failure message="AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)&#10;assert 'rejected' == 'applied'&#10;  &#10;  - applied&#10;  + rejected">E   AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)
+    assert 'rejected' == 'applied'
+      
+      - applied
+      + rejected</failure></testcase><testcase classname="tests.test_creation_canvas_service" name="test_create_generation_with_two_prompt_references[explicit-batch]" time="0.068"><failure message="AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)&#10;assert 'rejected' == 'applied'&#10;  &#10;  - applied&#10;  + rejected">E   AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)
+    assert 'rejected' == 'applied'
+      
+      - applied
+      + rejected</failure></testcase><testcase classname="tests.test_creation_canvas_service" name="test_create_generation_with_two_prompt_references[omitted-direct]" time="0.069"><failure message="AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)&#10;assert 'rejected' == 'applied'&#10;  &#10;  - applied&#10;  + rejected">E   AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)
+    assert 'rejected' == 'applied'
+      
+      - applied
+      + rejected</failure></testcase><testcase classname="tests.test_creation_canvas_service" name="test_create_generation_with_two_prompt_references[omitted-batch]" time="0.061"><failure message="AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)&#10;assert 'rejected' == 'applied'&#10;  &#10;  - applied&#10;  + rejected">E   AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)
+    assert 'rejected' == 'applied'
+      
+      - applied
+      + rejected</failure></testcase><testcase classname="tests.test_agent_gateway" name="test_agent_creates_two_prompt_references_with_omitted_orders" time="0.150"><failure message="AssertionError: {'commandId': 'c3e4eb3b-bc35-5368-b4d5-d0f4b52baf03', 'projectId': '019324a5-b4d8-4aaa-a3e8-c207daad7bc2', 'inputFingerprint': '55ab962d568487bb53c853a79914c0bab42acbd6ddbeec8da6cf628521248b20', 'status': 'rejected', ...}&#10;assert 'rejected' == 'applied'&#10;  &#10;  - applied&#10;  + rejected">E   AssertionError: {'commandId': 'c3e4eb3b-bc35-5368-b4d5-d0f4b52baf03', 'projectId': '019324a5-b4d8-4aaa-a3e8-c207daad7bc2', 'inputFingerprint': '55ab962d568487bb53c853a79914c0bab42acbd6ddbeec8da6cf628521248b20', 'status': 'rejected', ...}
+    assert 'rejected' == 'applied'
+      
+      - applied
+      + rejected</failure></testcase></testsuite></testsuites>
