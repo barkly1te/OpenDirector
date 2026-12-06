@@ -1,0 +1,12 @@
+name: PR 636 pinned release matrix
+on:
+  push:
+    branches: ['evidence/pr636-6aef6f0e']
+    paths: ['.github/workflows/pr636-pinned*.yml']
+permissions:
+  contents: read
+jobs:
+  release:
+    uses: ./.github/workflows/pr636-pinned-release.yml
+    with:
+      static-checks: true
