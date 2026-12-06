@@ -1,0 +1,8 @@
+{
+  "previous": "be2f312dc083a4bbbe946ee0fcdacf1b0d4a58a4",
+  "candidate": "6aef6f0e077329108cece7a0abead9cb6334f9a5",
+  "identical_match_decisions": {
+    "direct": 640,
+    "batch": 640
+  }
+}
