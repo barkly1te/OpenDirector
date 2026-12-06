@@ -28,11 +28,11 @@ jobs:
       - name: Repeat unchanged native cancellation fixture
         run: |
           git rev-parse HEAD
-          cases=()
-          for n in {1..25}; do cases+=('tests/test_native_runtime.py::test_cancel_native_process_group[codex]'); done
-          python -m pytest --keep-duplicates -q --tb=short "${cases[@]}" --junitxml=cancellation.xml
+          for n in {1..25}; do
+            python -m pytest -q --tb=short 'tests/test_native_runtime.py::test_cancel_native_process_group[codex]' --junitxml="cancellation-$n.xml"
+          done
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: cancellation-${{ matrix.revision }}
-          path: cancellation.xml
+          path: cancellation-*.xml
