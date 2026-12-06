@@ -1,0 +1,18 @@
+name: Run candidate Release checks
+on:
+  push:
+    branches: ['evidence/pr636-6aef6f0e']
+    paths: ['.github/workflows/pr636-candidate-checks.yml']
+permissions:
+  actions: write
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Run the standard Release checks for the pinned candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api 'repos/barkly1te/OpenDirector/git/ref/heads/verify/pr636-6aef6f0e' --jq '.object.sha')" = '6aef6f0e077329108cece7a0abead9cb6334f9a5'
+          gh workflow run ci.yml --repo barkly1te/OpenDirector --ref 'verify/pr636-6aef6f0e'
