@@ -1,0 +1,95 @@
+name: PR 636 fixed revision evidence
+on:
+  push:
+    branches: ['evidence/pr636-6aef6f0e']
+    paths: ['.github/workflows/pr636-proof.yml', 'pr636-proof/browser.mjs', 'pr636-proof/storage.py']
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version-file: '.nvmrc'
+      - name: Check out the three immutable revisions
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/baseline" d009b37e24c549b4524f3e72f5fb66ebf86f46c0
+          git worktree add --detach "$RUNNER_TEMP/published" 4be6ecb31cdff99f5286d623d09f0aab073a33d5
+          git worktree add --detach "$RUNNER_TEMP/candidate" 6aef6f0e077329108cece7a0abead9cb6334f9a5
+          echo "PR_BASE=$RUNNER_TEMP/baseline" >> "$GITHUB_ENV"
+          echo "PR_HEAD=$RUNNER_TEMP/published" >> "$GITHUB_ENV"
+          echo "PR_CANDIDATE=$RUNNER_TEMP/candidate" >> "$GITHUB_ENV"
+          echo "PR_PYTHON=$(which python)" >> "$GITHUB_ENV"
+      - name: Install the pinned app and browser dependencies
+        run: |
+          cd "$PR_CANDIDATE"
+          python -m pip install -r requirements.txt
+          npm ci --no-audit --no-fund
+          for dir in "$PR_HEAD" "$PR_BASE"; do
+            cmp package-lock.json "$dir/package-lock.json"
+            ln -s "$PR_CANDIDATE/node_modules" "$dir/node_modules"
+          done
+          npm install --prefix "$RUNNER_TEMP/proof-browser" --no-save --no-package-lock playwright-core@1.58.2
+          node "$RUNNER_TEMP/proof-browser/node_modules/playwright-core/cli.js" install --with-deps --only-shell chromium
+          echo "PLAYWRIGHT_MODULE=$RUNNER_TEMP/proof-browser/node_modules/playwright-core/index.mjs" >> "$GITHUB_ENV"
+          echo "VITE_CLI=$PR_CANDIDATE/node_modules/vite/bin/vite.js" >> "$GITHUB_ENV"
+      - name: Browser creation, reload and rejected command
+        run: node pr636-proof/browser.mjs
+      - name: Old reader roundtrip on the published and proposed revisions
+        run: |
+          PR_CANDIDATE="$PR_HEAD" PR_STORAGE_OUTPUT=storage-published.json python pr636-proof/storage.py
+          PR_STORAGE_OUTPUT=storage-candidate.json python pr636-proof/storage.py
+      - name: Run the same regression cases on base and candidate
+        run: |
+          out="$GITHUB_WORKSPACE/pr636-proof"
+          cd "$PR_CANDIDATE"
+          cases=(tests/test_creation_canvas_service.py::test_create_generation_with_two_prompt_references{\[explicit-direct\],\[explicit-batch\],\[omitted-direct\],\[omitted-batch\]} tests/test_agent_gateway.py::test_agent_creates_two_prompt_references_with_omitted_orders)
+          export PYTHONPATH="$PR_BASE/packages/core/src:$PR_BASE/apps/api/src"
+          set +e
+          python -m pytest -q "${cases[@]}" --tb=line --junitxml="$out/before.xml"
+          status=$?
+          set -e
+          test "$status" -eq 1
+          python -c 'import sys,xml.etree.ElementTree as E; s=E.parse(sys.argv[1]).find("testsuite"); assert s.get("tests") == s.get("failures") == "5" and s.get("errors") == "0", s.attrib' "$out/before.xml"
+          export PYTHONPATH="$PR_CANDIDATE/packages/core/src:$PR_CANDIDATE/apps/api/src"
+          python -m pytest -q tests/test_creation_canvas_service.py tests/test_agent_gateway.py tests/test_creation_storage.py tests/test_creation_reference_editor.py tests/test_creation_contracts.py --junitxml="$out/after.xml"
+      - name: Archive reproduction records
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pr636-fixed-shas
+          path: |
+            pr636-proof/*.png
+            pr636-proof/*.json
+            pr636-proof/*.xml
+          if-no-files-found: error
+      - name: Diagnostic server output
+        if: failure()
+        run: tail -n 80 pr636-proof/*-servers.log || true
+  publish-evidence:
+    needs: reproduce
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: 'evidence/pr636-6aef6f0e'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: pr636-fixed-shas
+          path: pr636-proof/results
+      - name: Save the verification output to the evidence branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add pr636-proof/results
+          git commit -m 'Record browser and rollback evidence for PR 636' && git push origin HEAD:refs/heads/evidence/pr636-6aef6f0e
