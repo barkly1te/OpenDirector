@@ -1,4 +1,5 @@
 name: PR 636 pinned release matrix
+run-name: PR 636 full release matrix at 6aef6f0e
 on:
   push:
     branches: ['evidence/pr636-6aef6f0e']
