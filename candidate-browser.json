@@ -1,0 +1,221 @@
+{
+  "testedBackend": "bb80eef31fa95e7708a8da516d82bcb5ef77e59b",
+  "input": {
+    "spec": {
+      "id": "d7cca372-8440-4abf-a110-5c7f8262cc41",
+      "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+      "kind": "text",
+      "purpose": "generation",
+      "promptContent": [
+        {
+          "type": "reference",
+          "referenceId": "896c83ac-7e63-44b3-8013-7c811fd0b6f7"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "reference",
+          "referenceId": "586ac8fd-4242-403f-835b-a88b3e728520"
+        }
+      ]
+    },
+    "item": {
+      "id": "b630a1e8-31df-4bf8-9f15-3c7470ec02e7",
+      "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+      "kind": "text",
+      "title": "Atomic references",
+      "position": {
+        "x": 730,
+        "y": 225
+      },
+      "binding": {
+        "role": "generation",
+        "objectRef": {
+          "id": "d7cca372-8440-4abf-a110-5c7f8262cc41"
+        }
+      }
+    },
+    "references": [
+      {
+        "id": "896c83ac-7e63-44b3-8013-7c811fd0b6f7",
+        "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+        "targetSpecId": "d7cca372-8440-4abf-a110-5c7f8262cc41",
+        "binding": "follow_current",
+        "source": {
+          "id": "6b9bfad3-0002-418a-8aba-a71cad7d540c"
+        }
+      },
+      {
+        "id": "586ac8fd-4242-403f-835b-a88b3e728520",
+        "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+        "targetSpecId": "d7cca372-8440-4abf-a110-5c7f8262cc41",
+        "binding": "follow_current",
+        "source": {
+          "id": "9b102bb3-8966-402f-a1af-75ae7d7084ab"
+        }
+      }
+    ]
+  },
+  "receipt": {
+    "commandId": "2fb373aa-e353-4a3a-bd21-6bc04c7f611b",
+    "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+    "inputFingerprint": "e4658f7e114a6aef74a191af1a0d9dddcadf3bdb0eb5a3ca0a176d35e1d33f5f",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "canvas_item",
+        "id": "b630a1e8-31df-4bf8-9f15-3c7470ec02e7",
+        "revision": 1
+      },
+      {
+        "objectType": "generation_spec",
+        "id": "d7cca372-8440-4abf-a110-5c7f8262cc41",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "586ac8fd-4242-403f-835b-a88b3e728520",
+        "revision": 1
+      },
+      {
+        "objectType": "reference",
+        "id": "896c83ac-7e63-44b3-8013-7c811fd0b6f7",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 6
+  },
+  "rejection": {
+    "input": {
+      "spec": {
+        "id": "05b03f21-f5c3-4a17-b38d-e895cf26294c",
+        "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+        "kind": "text",
+        "purpose": "generation",
+        "promptContent": [
+          {
+            "type": "reference",
+            "referenceId": "09a79f18-5749-4384-bdc7-b586b0fd0ce3"
+          },
+          {
+            "type": "text",
+            "text": " and "
+          },
+          {
+            "type": "reference",
+            "referenceId": "951a7c02-2307-40d4-855a-945928456ef8"
+          }
+        ]
+      },
+      "item": {
+        "id": "274b9546-9f12-4fb6-8890-aedade1e42e6",
+        "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+        "kind": "text",
+        "title": "Atomic references",
+        "position": {
+          "x": 730,
+          "y": 225
+        },
+        "binding": {
+          "role": "generation",
+          "objectRef": {
+            "id": "05b03f21-f5c3-4a17-b38d-e895cf26294c"
+          }
+        }
+      },
+      "references": [
+        {
+          "id": "09a79f18-5749-4384-bdc7-b586b0fd0ce3",
+          "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+          "targetSpecId": "05b03f21-f5c3-4a17-b38d-e895cf26294c",
+          "binding": "follow_current",
+          "source": {
+            "id": "6b9bfad3-0002-418a-8aba-a71cad7d540c"
+          }
+        },
+        {
+          "id": "951a7c02-2307-40d4-855a-945928456ef8",
+          "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+          "targetSpecId": "05b03f21-f5c3-4a17-b38d-e895cf26294c",
+          "binding": "follow_current",
+          "source": {
+            "id": "a93cedde-ed54-4775-87e2-3fc0e6cb2956"
+          }
+        }
+      ]
+    },
+    "receipt": {
+      "commandId": "abee44bc-6e41-40d3-bca4-e5a0dff842e0",
+      "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+      "inputFingerprint": "808ef94f099a20d515ef70abd8ddc315a92821ed78aaf0f36fde6880eee28a37",
+      "status": "rejected",
+      "changed": [],
+      "jobIds": [],
+      "issues": [
+        {
+          "code": "missing_object",
+          "message": "The requested item no longer exists.",
+          "objectId": "a93cedde-ed54-4775-87e2-3fc0e6cb2956",
+          "field": null
+        }
+      ],
+      "eventCursor": 6
+    }
+  },
+  "before": {
+    "cursor": 5,
+    "canvasItems": 2
+  },
+  "afterReload": {
+    "cursor": 6,
+    "canvasItems": [
+      {
+        "id": "6b9bfad3-0002-418a-8aba-a71cad7d540c",
+        "title": "Character"
+      },
+      {
+        "id": "9b102bb3-8966-402f-a1af-75ae7d7084ab",
+        "title": "Setting"
+      },
+      {
+        "id": "b630a1e8-31df-4bf8-9f15-3c7470ec02e7",
+        "title": "Atomic references"
+      }
+    ],
+    "references": [
+      {
+        "id": "896c83ac-7e63-44b3-8013-7c811fd0b6f7",
+        "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+        "revision": 1,
+        "targetSpecId": "d7cca372-8440-4abf-a110-5c7f8262cc41",
+        "role": "reference",
+        "order": 0,
+        "active": true,
+        "binding": "follow_current",
+        "source": {
+          "objectType": "canvas_item",
+          "id": "6b9bfad3-0002-418a-8aba-a71cad7d540c"
+        }
+      },
+      {
+        "id": "586ac8fd-4242-403f-835b-a88b3e728520",
+        "projectId": "047f8fa0-c9b1-4f54-a40c-a507da3b8f16",
+        "revision": 1,
+        "targetSpecId": "d7cca372-8440-4abf-a110-5c7f8262cc41",
+        "role": "reference",
+        "order": 1,
+        "active": true,
+        "binding": "follow_current",
+        "source": {
+          "objectType": "canvas_item",
+          "id": "9b102bb3-8966-402f-a1af-75ae7d7084ab"
+        }
+      }
+    ],
+    "jobs": []
+  }
+}

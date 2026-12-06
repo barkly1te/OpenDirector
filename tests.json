@@ -1,0 +1,1471 @@
+{
+  "base": "d009b37e24c549b4524f3e72f5fb66ebf86f46c0",
+  "candidate": "bb80eef31fa95e7708a8da516d82bcb5ef77e59b",
+  "testsOnBase": [
+    {
+      "name": "test_create_generation_with_two_prompt_references[explicit-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[explicit-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[omitted-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[omitted-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[mixed-zero-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[mixed-zero-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[mixed-custom-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[mixed-custom-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: (ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None),)\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[order-conflict-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert 'Reference order is duplicated for its target' in 'Value error, Prompt references must belong to the same generation spec'\n +  where 'Value error, Prompt references must belong to the same generation spec' = ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None).message"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[order-conflict-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert 'Reference order is duplicated for its target' in 'Value error, Prompt references must belong to the same generation spec'\n +  where 'Value error, Prompt references must belong to the same generation spec' = ContractIssue(code='invalid_input', message='Value error, Prompt references must belong to the same generation spec', objectId=None, field=None, relatedObjectId=None).message"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[missing-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert [('invalid_input', None)] == [('missing_ob...5360868de8'))]\n  \n  At index 0 diff: ('invalid_input', None) != ('missing_object', UUID('8c8f1806-14db-4dd2-a2d7-6c5360868de8'))\n  Use -v to get more diff"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[missing-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert [('invalid_input', None)] == [('missing_ob...1829aaf87c'))]\n  \n  At index 0 diff: ('invalid_input', None) != ('missing_object', UUID('b289969b-6997-4351-9b2c-e81829aaf87c'))\n  Use -v to get more diff"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[locked-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert [('invalid_input', None)] == [('role_restr...f2a64d9220'))]\n  \n  At index 0 diff: ('invalid_input', None) != ('role_restricted', UUID('efc8b93c-7268-4fff-829c-67f2a64d9220'))\n  Use -v to get more diff"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[locked-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert [('invalid_input', None)] == [('role_restr...35a5bc5c72'))]\n  \n  At index 0 diff: ('invalid_input', None) != ('role_restricted', UUID('2b8dda55-5448-4d90-a3fe-d835a5bc5c72'))\n  Use -v to get more diff"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[blank-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert [('invalid_input', None)] == [('reference_...9d8186c42b'))]\n  \n  At index 0 diff: ('invalid_input', None) != ('reference_invalid', UUID('51cdaaae-c28e-53ed-98af-ae9d8186c42b'))\n  Use -v to get more diff"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[blank-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert [('invalid_input', None)] == [('reference_...b3ba32b360'))]\n  \n  At index 0 diff: ('invalid_input', None) != ('reference_invalid', UUID('6cf32e0d-0bf3-50bd-903e-afb3ba32b360'))\n  Use -v to get more diff"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[incompatible-direct]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert [('invalid_input', None)] == [('reference_...b3ff445863'))]\n  \n  At index 0 diff: ('invalid_input', None) != ('reference_invalid', UUID('727e188e-b0df-474b-b281-32b3ff445863'))\n  Use -v to get more diff"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[incompatible-batch]",
+      "outcome": "failed",
+      "assertion": "AssertionError: assert [('invalid_input', None)] == [('reference_...ce6be2f010'))]\n  \n  At index 0 diff: ('invalid_input', None) != ('reference_invalid', UUID('ea64c250-d3e1-43a7-b957-b1ce6be2f010'))\n  Use -v to get more diff"
+    },
+    {
+      "name": "test_agent_creates_two_prompt_references_with_omitted_orders",
+      "outcome": "failed",
+      "assertion": "AssertionError: {'commandId': '41bc6c9d-0bcb-51c7-9775-58c6a5b820a2', 'projectId': '9b364e21-1dd3-403d-8d1c-c2a77fa77d91', 'inputFingerprint': '23e01421a15878ca12559fc08ce6e50832ef1e77c48ef6324de3aef625266c00', 'status': 'rejected', ...}\nassert 'rejected' == 'applied'\n  \n  - applied\n  + rejected"
+    }
+  ],
+  "testsOnCandidate": [
+    {
+      "name": "test_hidden_follow_source_reopens_with_stable_identity_and_duplicate_reference_is_noop",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_projection_reuses_read_basis_checks_each_asset_once_and_rechecks_changed_files",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_a_material_item_shown_without_a_title_is_named_after_its_asset",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_blank_rejected_and_batch_rolls_back_all_earlier_operations",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_concurrent_move_and_locked_parent_do_not_overwrite_newer_state",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_frame_mode_limits_current_image_sources_and_rejects_over_limit_mode_switch[follow_current]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_frame_mode_limits_current_image_sources_and_rejects_over_limit_mode_switch[pinned]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_subject_reference_freezes_document_and_expands_assets",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_hidden_group_projection_and_show_child_restore_ancestor_identity",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_reveal_batch_preserves_content_and_groups_rejects_stale_input_and_undoes_visibility",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_missing_and_blank_text_sources_are_unavailable_and_cannot_be_connected",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_is_visible_without_a_job_and_replayable",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_reference_failure_rolls_back",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_connects_existing_reference",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[explicit-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[explicit-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[omitted-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[omitted-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[mixed-zero-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[mixed-zero-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[mixed-custom-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[mixed-custom-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[order-conflict-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[order-conflict-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[missing-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[missing-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[locked-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[locked-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[blank-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[blank-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[incompatible-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_with_two_prompt_references[incompatible-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_replay_uses_the_recorded_order_rule[current-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_replay_uses_the_recorded_order_rule[current-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_replay_uses_the_recorded_order_rule[legacy-direct]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_generation_replay_uses_the_recorded_order_rule[legacy-batch]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[direct-omitted-saved]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[direct-omitted-journal]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[direct-omitted-bundle]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[direct-explicit-zero-saved]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[direct-explicit-zero-journal]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[direct-explicit-zero-bundle]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[batch-omitted-saved]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[batch-omitted-journal]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[batch-omitted-bundle]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[batch-explicit-zero-saved]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[batch-explicit-zero-journal]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_generation_preserves_old_reader_and_strict_replay[batch-explicit-zero-bundle]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_item_status_is_scoped_and_read_only",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_item_wait_returns_on_change_and_timeout",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_reference_sources_create_a_connected_video_node[follow_current]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_reference_sources_create_a_connected_video_node[pinned]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_material_show_uses_media_ratio_unless_size_authored[False-size0]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_material_show_uses_media_ratio_unless_size_authored[False-size1]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_material_show_uses_media_ratio_unless_size_authored[False-size2]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_material_show_uses_media_ratio_unless_size_authored[True-size0]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_material_show_uses_media_ratio_unless_size_authored[True-size1]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_material_show_uses_media_ratio_unless_size_authored[True-size2]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_group_color_is_set_reset_and_validated",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_update_without_color_keeps_its_historical_fingerprint",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_job_status_answers_every_job_from_one_snapshot",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_job_status_omits_settled_jobs_and_reports_missing_ones",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_jobs_returns_on_any_or_all_and_stops_at_the_timeout",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_jobs_holds_the_group_it_started_with",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_job_status_includes_delivery_from_the_same_snapshot",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_open_text_contents_isolate_one_unreadable_body",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_placement_persists_nested_coordinates_and_preserves_position_on_reparent",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_placement_rejects_entire_batch[missing_parent]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_placement_rejects_entire_batch[locked_parent]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_placement_rejects_entire_batch[locked_reparent]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_placement_rejects_entire_batch[cycle]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_placement_rejects_entire_batch[stale_version]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_copies_the_snapshot_once_while_nothing_is_committed",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_reports_a_terminal_state_committed_during_the_wait[failed]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_reports_a_terminal_state_committed_during_the_wait[cancelled]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_reports_a_terminal_state_committed_during_the_wait[interrupted]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_rereads_after_an_unrelated_commit_and_keeps_waiting",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_sees_a_commit_from_another_store_on_the_same_workspace",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_answers_after_the_catalog_lock_is_released",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_wait_rebuilds_delivery_from_the_snapshot_that_moved_the_head",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_status_wait_copies_once_and_returns_on_a_commit",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_new_project_reopens_without_changing_existing_project_storage",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_creation_recovers_from_each_file_commit_checkpoint[journaled]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_creation_recovers_from_each_file_commit_checkpoint[directory_ready]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_creation_recovers_from_each_file_commit_checkpoint[bundle_written]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_creation_recovers_from_each_file_commit_checkpoint[directory_moved]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_creation_recovers_from_each_file_commit_checkpoint[published]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_creation_recovers_from_each_file_commit_checkpoint[finished]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[Renamed-journaled]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[Renamed-directory_ready]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[Renamed-bundle_written]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[Renamed-directory_staged]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[Renamed-directory_moved]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[Renamed-published]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[Renamed-finished]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[example-journaled]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[example-directory_ready]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[example-bundle_written]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[example-directory_staged]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[example-directory_moved]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[example-published]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rename_recovers_with_snapshot_receipt_and_outbox_together[example-finished]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_query_finishes_pending_publication_before_exposing_a_result",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_idempotency_precedes_version_and_session_checks",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_version_rejections_and_noops_are_durable_without_change_events",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_invalid_creation_names_never_write_a_journal_or_project[]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_invalid_creation_names_never_write_a_journal_or_project[../escape]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_invalid_creation_names_never_write_a_journal_or_project[CON]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_invalid_creation_names_never_write_a_journal_or_project[a:b]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_invalid_creation_names_never_write_a_journal_or_project[abc.]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_invalid_creation_names_never_write_a_journal_or_project[.opendirector-reserved]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_name_conflicts_and_case_only_renames_preserve_files",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_leases_expiry_external_moves_and_closed_rename_guards",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_reopening_a_persistent_editor_reuses_the_lease",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_navigation_reuses_index_and_rechecks_external_directory_changes",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_duplicate_ids_unknown_projects_and_legacy_formats_are_rejected",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_cleanup_unreadable_removes_only_invalid_project_directories",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_cleanup_unreadable_reports_partial_failures_and_preserves_files",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_cleanup_unreadable_removes_pending_recovery_journal",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_future_format_is_not_overwritten_or_read_as_an_empty_project",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_unrecoverable_commit_blocks_queries_but_preserves_other_projects",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_corrupt_journal_is_retained_without_exposing_a_partial_snapshot",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_destination_appearing_during_recovery_is_never_overwritten",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_symlinks_and_missing_commit_records_are_not_followed_or_replaced",
+      "outcome": "skipped"
+    },
+    {
+      "name": "test_cached_history_still_detects_changed_ancestor_with_same_size_and_mtime[in_place]",
+      "outcome": "skipped"
+    },
+    {
+      "name": "test_cached_history_still_detects_changed_ancestor_with_same_size_and_mtime[replacement]",
+      "outcome": "skipped"
+    },
+    {
+      "name": "test_cached_history_still_detects_changed_ancestor_with_same_size_and_mtime[missing]",
+      "outcome": "skipped"
+    },
+    {
+      "name": "test_long_history_is_validated_from_disk_only_once",
+      "outcome": "skipped"
+    },
+    {
+      "name": "test_returned_snapshots_and_history_cannot_mutate_record_cache",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_byte_verified_cache_detects_rewrites_with_unchanged_file_signature[head]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_byte_verified_cache_detects_rewrites_with_unchanged_file_signature[ancestor]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_public_history_copies_do_not_hold_catalog_lock",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_storage_commit_checks_object_versions_and_replays_without_rerunning_service",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_concurrent_same_revision_commands_have_one_winner",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_caught_up_poll_uses_the_cached_head_without_replaying_history",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_paginated_outbox_has_no_duplicate_or_skipped_events",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_real_file_write_failure_preserves_recoverable_intent[journal]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_real_file_write_failure_preserves_recoverable_intent[bundle]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_real_file_write_failure_preserves_recoverable_intent[manifest]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_active_jobs_prevent_rename_and_background_completion_survives_closed_window",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_delete_requires_a_closed_project_and_removes_it_from_the_list",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_delete_mode_reports_the_platform_recycle_bin",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_a_deletion_that_cannot_reach_the_recycle_bin_keeps_the_project",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_restore_from_trash_is_not_offered",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_unversioned_internal_writes_and_unknown_schema_versions_preserve_prior_state",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_commit_reports_reason_and_preserves_snapshot[validation]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_commit_reports_reason_and_preserves_snapshot[value]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_commit_reports_reason_and_preserves_snapshot[project]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_list_projects_scans_directories_and_manifests_once",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_unrelated_canvas_reads_during_journaled_commit",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_publication_pause_allows_another_process_to_open_and_save",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_list_projects_still_checks_the_manifest_name_against_the_head",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_cold_snapshot_parses_only_the_head_then_history_validates_the_chain",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_trash_removes_without_replaying_history_or_writing_a_commit",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_trash_is_a_durable_receipt_after_validating_ancestry",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_trash_on_a_corrupt_chain_publishes_nothing_and_still_allows_delete",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_first_autosave_after_a_cold_open_reuses_the_warmed_chain",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_write_replays_outside_catalog_lock_and_rechecks_changed_head",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_commit_reads_retry_when_rename_moves_the_history[receipt]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_commit_reads_retry_when_rename_moves_the_history[changes]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_plain_snapshot_reads_do_not_warm_history_in_the_background",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_caught_up_changes_joins_the_open_warm",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_failed_warm_is_retried_and_a_start_failure_does_not_stick",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_commit_does_not_wait_for_a_warm_of_an_older_head",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_caught_up_changes_validates_a_cold_head_chain",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_autosave_racing_the_warm_joins_it_instead_of_replaying_in_parallel",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_corrupt_ancestor_blocks_writes_but_the_broken_canvas_can_still_be_deleted",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_concurrent_cold_record_parses_keep_cache_byte_accounting",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_a_lapsed_lease_has_a_stable_code_and_a_heartbeat_restores_it",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_snapshot_if_changed_copies_only_when_the_head_moves",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_snapshot_if_changed_finishes_a_pending_publication_like_snapshot",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_snapshot_if_changed_rejects_a_rewritten_head_like_snapshot",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_tool_events_preserve_concrete_capability_error_codes",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_tool_event_preserves_nested_import_receipt_issue",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_agent_creates_two_prompt_references_with_omitted_orders",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_concurrent_replay_executes_once_and_conflicting_input_is_rejected",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_non_uuid_native_write_conflict_guides_receipt_lookup_by_original_command_id",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_cli_call_id_conflict_guides_receipt_lookup_without_duplicate_writes",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_failed_calls_replay_without_limiting_subsequent_calls",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_errors_keep_the_code_at_the_agent_boundary",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_disconnect_keeps_accepted_operation_and_close_blocks_new_calls",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_rejected_receipt_and_forged_scope_are_consistent",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_skill_read_resolves_directory_alias_and_preserves_boundary",
+      "outcome": "skipped"
+    },
+    {
+      "name": "test_canvas_hide_schema_and_field_errors",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_clear_canvas_preserves_contents_and_respects_locks",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_batch_schema_and_rejection_preserve_agent_scope",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_agent_batch_returns_persisted_canvas_placement",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_batch_hide_is_atomic_and_replayable",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_selected_models_are_turn_context_not_global_state",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_missing_versions_identify_target[generation.submit-payload0-generation_spec]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_missing_versions_identify_target[canvas.hide-payload1-canvas_item]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_submit_names_every_missing_version_with_its_code",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_model_preferences_do_not_add_a_business_veto",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_close_cancels_a_pending_job_status_wait",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_a_query_argument_shape_that_is_not_read_only_stays_a_tool_error",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_close_cancels_pending_canvas_status_wait",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_default_runtime_accepts_cli_command_without_help_state",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_read_only_query_answers_while_a_write_holds_the_execution_slot",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_all_retained_nodes_and_editors_roundtrip_and_share_base",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_cross_language_fixture_matches_normalized_python_contract",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[empty-configure_generation-empty]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[empty-upload_material-material]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[empty-save_manual_text-material]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[empty-add_reference-generation]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[empty-accept_generation-generation]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[material-upload_material-material]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[material-save_manual_text-material]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[generation-accept_generation-generation]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[generation-add_reference-generation]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_purpose_locks_only_after_accepted_operation[generation-select_result-generation]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_role_restrictions_cannot_be_bypassed_by_shared_media_type[material-accept_generation]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_role_restrictions_cannot_be_bypassed_by_shared_media_type[material-add_reference]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_role_restrictions_cannot_be_bypassed_by_shared_media_type[material-configure_generation]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_role_restrictions_cannot_be_bypassed_by_shared_media_type[generation-save_manual_text]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_role_restrictions_cannot_be_bypassed_by_shared_media_type[generation-upload_material]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_role_restrictions_cannot_be_bypassed_by_shared_media_type[empty-select_result]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>0]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>1]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>2]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>3]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>4]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>5]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>6]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>7]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>8]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>9]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>10]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>11]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>12]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>13]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inconsistent_new_project_graph_is_rejected[<lambda>14]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_references_lock_empty_node_and_hidden_sources_still_resolve",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_generation_nodes_retain_only_a_matching_explicit_output",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_undo_can_restore_empty_display_without_removing_accepted_history",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_following_self_references_and_cycles_roundtrip_without_changing_jobs[links0]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_following_self_references_and_cycles_roundtrip_without_changing_jobs[links1]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_following_self_references_and_cycles_roundtrip_without_changing_jobs[links2]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_non_reference_cycles_remain_rejected[group]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_non_reference_cycles_remain_rejected[job_attempt]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_track_overlap_rejected_without_truncating_long_audio",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_frozen_execution_identity_excludes_presentation_and_ui_state",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_saved_job_and_checkpoint_fingerprints_preserve_codec_field_presence[before-codec-fields]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_saved_job_and_checkpoint_fingerprints_preserve_codec_field_presence[explicit-null-codecs]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_saved_job_and_checkpoint_fingerprints_preserve_codec_field_presence[verified-codecs]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_snapshot_excludes_selection_credentials_and_wrong_model",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_model_public_contract_accepts_existing_configuration_outputs[agent]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_model_public_contract_accepts_existing_configuration_outputs[image]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_model_public_contract_accepts_existing_configuration_outputs[video]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_model_public_contract_accepts_existing_configuration_outputs[audio]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_shared_generation_contract_rejects_segmentation_models[image]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_shared_generation_contract_rejects_segmentation_models[video]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_shared_generation_contract_rejects_depth_models",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_credential_write_is_separate_and_protocols_are_restricted",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_video_capabilities_and_reference_rules_reuse_existing_profiles",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_transmitted_text_reference_implicitly_supplies_a_blank_prompt",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_frame_mode_counts_retained_image_relations_before_transmission_filtering",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_seedance_image_reference_resolution_and_audio_duration_constraints",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_unknown_submission_requires_review_and_cancel_does_not_change_role",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_ui_capabilities_use_role_and_model_constraints",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_same_command_parser_rejects_forged_flags_and_missing_versions",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_commands_prevent_role_bypass_and_require_explicit_draft_discard",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_delete_requires_impact_preview_and_rejected_receipt_cannot_claim_changes",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_generated_schemas_are_current_and_distinguish_defaults",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_effective_video_mode_uses_transmitted_media_and_keeps_editable_intent[text-content-first_frame]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_effective_video_mode_uses_transmitted_media_and_keeps_editable_intent[image-context_only-first_frame]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_effective_video_mode_uses_transmitted_media_and_keeps_editable_intent[image-content-reference]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_effective_video_mode_uses_transmitted_media_and_keeps_editable_intent[video-content-reference]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_effective_video_mode_uses_transmitted_media_and_keeps_editable_intent[audio-content-reference]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_music_fields_leave_speech_fingerprints_unchanged",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_generation_version_requirements_generate_schema_without_rejecting_saved_commands",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_voice_names_accept_provider_identifiers_and_unicode[voice_test-1]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_voice_names_accept_provider_identifiers_and_unicode[\\u52a8\\u6f2b\\u6d77\\u7ef5]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_voice_names_reject_invalid_characters_and_lengths[]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_voice_names_reject_invalid_characters_and_lengths[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_voice_names_reject_invalid_characters_and_lengths[../voice]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_voice_names_reject_invalid_characters_and_lengths[voice\\n]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_voice_names_reject_invalid_characters_and_lengths[voice name]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_pinned_reference_schema_requires_canvas_provenance_type_and_preserves_legacy_json",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_generation_options_match_shared_validation[vllm_omni-allowed0]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_audio_generation_options_match_shared_validation[volcengine-allowed1]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_inline_repeat_delete_disconnect_and_undo_are_one_business_relationship",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_empty_structured_prompt_cannot_fall_back_to_deleted_inline_labels",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_replacing_a_reference_to_the_same_source_commits_as_one_edit[follow_current]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_replacing_a_reference_to_the_same_source_commits_as_one_edit[pinned]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_hidden_following_and_fixed_versions_survive_source_changes",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_persisted_editor_undo_restores_same_identity_with_versions[follow_current]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_persisted_editor_undo_restores_same_identity_with_versions[pinned]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_create_open_release_rename_and_reopen_via_typed_commands",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_conflicting_command_id_and_stale_version_have_distinct_outcomes",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_api_exposes_only_implemented_commands_and_never_accepts_snapshot_replacement",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_storage_reports_how_a_deleted_project_leaves_the_disk",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_navigation_catalog_defers_commit_checks_to_open",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_lock_timeout_has_a_retryable_code_without_hiding_other_conflicts",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_unknown_and_legacy_projects_are_not_reinitialized",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_cleanup_api_removes_unreadable_projects_only",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_views_queries_and_revision_scoped_history_do_not_replace_business_state",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_disk_failure_has_no_premature_event_and_retry_recovers_same_receipt",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_new_routes_keep_existing_local_request_protection",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_app_assembly_recovers_a_previously_interrupted_commit",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_asset_list_accepts_visibility_filter_and_rejects_usage_values_in_its_place",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_open_canvas_returns_one_snapshot_with_authoritative_reference_edges",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_run_layout_reflows_subsequent_rows_after_children_grow",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_run_layout_respects_locked_runs_and_ordinary_root_items",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_run_layout_rejects_intersecting_locked_runs_atomically",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_run_layout_shares_material_but_rejects_shared_editable_objects",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_run_layout_rejects_unrepresentable_placement",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_publish_segment_plan_persists_a_read_only_card",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_canvas_owner_survives_expiry_and_server_restart_until_takeover",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_uploads_can_be_staged_during_project_publication",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[ui-node-undo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[ui-node-redo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[ui-parent-undo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[ui-parent-redo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[ui-second_owner-undo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[ui-second_owner-redo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[agent-node-undo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[agent-node-redo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[agent-parent-undo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[agent-parent-redo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[agent-second_owner-undo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_timeline_text_history_rechecks_all_current_owner_locks[agent-second_owner-redo]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_history_allows_lock_unlock_and_unrelated_edits_with_locked_timeline",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_shared_editor_history_checks_attached_media_owner_lock",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_history_reads_take_the_catalog_lock_only_to_resolve_the_head",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_redo_follows_undo_order_and_new_edit_discards_redo_branch",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_history_index_preserves_already_accepted_replays_and_background_changes",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_history_toolbar_avoids_deep_copies_and_replay_reads_history_once",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_warm_writes_reuse_validated_history_and_keep_idempotent_receipts[False]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_warm_writes_reuse_validated_history_and_keep_idempotent_receipts[True]",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_field_scoped_undo_preserves_other_fields_and_rejects_same_field_conflict",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_delete_preview_protects_visible_and_undo_then_clears_only_canvas_undo",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_delete_expired_preview_and_restart_after_publication",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_asset_list_uses_hidden_current_and_history_usage_is_authoritative",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_undo_material_binding_restores_empty_without_deleting_immutable_asset",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_reference_remove_undo_retains_identity_and_monotonic_revision",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_stack_document_retains_hidden_material_even_after_clearing_undo",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_asset_list_batches_history_and_tool_dependencies_without_stale_usage",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_asset_list_visibility_uses_all_owners_and_group_visibility_before_paging",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_asset_categories_include_subject_and_timeline_nodes_with_counts_before_paging",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_asset_used_only_by_an_active_pinned_reference_stays_listed_after_becoming_a_source",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_node_reference_catalog_reads_only_the_chosen_nodes_media",
+      "outcome": "passed"
+    },
+    {
+      "name": "test_reference_catalog_checks_files_against_its_one_snapshot",
+      "outcome": "passed"
+    }
+  ]
+}
